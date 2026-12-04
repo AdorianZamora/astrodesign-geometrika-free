@@ -78,6 +78,8 @@ You may share the unmodified files with the licence. You may not sell them, modi
 
 **Astrodesign Geometrika** has 71 glyphs (adds asteroids, lunar nodes, Lilith, angles, aspects, elements and Moon phases), signs inside circles, weights from 300 to 700, a 0 to 12 degree slant, the Outline family, variable fonts and licences for teams, web and apps.
 
+[![Astrodesign Geometrika full version: circled signs in motion, variable weight](media/full-version-motion.webp)](https://astrodesign.es/producto/astrodesign-geometrika/)
+
 [Get the full version at astrodesign.es](https://astrodesign.es/producto/astrodesign-geometrika/)
 
 ---
