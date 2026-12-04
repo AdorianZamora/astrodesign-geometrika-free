@@ -1,0 +1,231 @@
+{
+  "family": "Astrodesign Geometrika Free",
+  "version": "5.020",
+  "weights": {
+    "Light": 300,
+    "Regular": 400
+  },
+  "glyphs": [
+    {
+      "name": "Aries",
+      "name_es": "Aries",
+      "slug": "aries",
+      "key": "a",
+      "unicode": [
+        "U+2648"
+      ],
+      "char": "♈"
+    },
+    {
+      "name": "Taurus",
+      "name_es": "Tauro",
+      "slug": "taurus",
+      "key": "b",
+      "unicode": [
+        "U+2649"
+      ],
+      "char": "♉"
+    },
+    {
+      "name": "Gemini",
+      "name_es": "Géminis",
+      "slug": "gemini",
+      "key": "c",
+      "unicode": [
+        "U+264A"
+      ],
+      "char": "♊"
+    },
+    {
+      "name": "Cancer",
+      "name_es": "Cáncer",
+      "slug": "cancer",
+      "key": "d",
+      "unicode": [
+        "U+264B"
+      ],
+      "char": "♋"
+    },
+    {
+      "name": "Leo",
+      "name_es": "Leo",
+      "slug": "leo",
+      "key": "e",
+      "unicode": [
+        "U+264C"
+      ],
+      "char": "♌"
+    },
+    {
+      "name": "Virgo",
+      "name_es": "Virgo",
+      "slug": "virgo",
+      "key": "f",
+      "unicode": [
+        "U+264D"
+      ],
+      "char": "♍"
+    },
+    {
+      "name": "Libra",
+      "name_es": "Libra",
+      "slug": "libra",
+      "key": "g",
+      "unicode": [
+        "U+264E"
+      ],
+      "char": "♎"
+    },
+    {
+      "name": "Scorpio",
+      "name_es": "Escorpio",
+      "slug": "scorpio",
+      "key": "h",
+      "unicode": [
+        "U+264F"
+      ],
+      "char": "♏"
+    },
+    {
+      "name": "Sagittarius",
+      "name_es": "Sagitario",
+      "slug": "sagittarius",
+      "key": "i",
+      "unicode": [
+        "U+2650"
+      ],
+      "char": "♐"
+    },
+    {
+      "name": "Capricorn",
+      "name_es": "Capricornio",
+      "slug": "capricorn",
+      "key": "j",
+      "unicode": [
+        "U+2651"
+      ],
+      "char": "♑"
+    },
+    {
+      "name": "Aquarius",
+      "name_es": "Acuario",
+      "slug": "aquarius",
+      "key": "k",
+      "unicode": [
+        "U+2652"
+      ],
+      "char": "♒"
+    },
+    {
+      "name": "Pisces",
+      "name_es": "Piscis",
+      "slug": "pisces",
+      "key": "l",
+      "unicode": [
+        "U+2653"
+      ],
+      "char": "♓"
+    },
+    {
+      "name": "Sun",
+      "name_es": "Sol",
+      "slug": "sun",
+      "key": "n",
+      "unicode": [
+        "U+2609"
+      ],
+      "char": "☉"
+    },
+    {
+      "name": "Moon",
+      "name_es": "Luna",
+      "slug": "moon",
+      "key": "m",
+      "unicode": [
+        "U+263D"
+      ],
+      "char": "☽"
+    },
+    {
+      "name": "Mercury",
+      "name_es": "Mercurio",
+      "slug": "mercury",
+      "key": "q",
+      "unicode": [
+        "U+263F"
+      ],
+      "char": "☿"
+    },
+    {
+      "name": "Venus",
+      "name_es": "Venus",
+      "slug": "venus",
+      "key": "p",
+      "unicode": [
+        "U+2640"
+      ],
+      "char": "♀"
+    },
+    {
+      "name": "Mars",
+      "name_es": "Marte",
+      "slug": "mars",
+      "key": "o",
+      "unicode": [
+        "U+2642"
+      ],
+      "char": "♂"
+    },
+    {
+      "name": "Jupiter",
+      "name_es": "Júpiter",
+      "slug": "jupiter",
+      "key": "s",
+      "unicode": [
+        "U+2643"
+      ],
+      "char": "♃"
+    },
+    {
+      "name": "Saturn",
+      "name_es": "Saturno",
+      "slug": "saturn",
+      "key": "t",
+      "unicode": [
+        "U+2644"
+      ],
+      "char": "♄"
+    },
+    {
+      "name": "Uranus",
+      "name_es": "Urano",
+      "slug": "uranus",
+      "key": "u",
+      "unicode": [
+        "U+2645"
+      ],
+      "char": "♅"
+    },
+    {
+      "name": "Neptune",
+      "name_es": "Neptuno",
+      "slug": "neptune",
+      "key": "v",
+      "unicode": [
+        "U+2646"
+      ],
+      "char": "♆"
+    },
+    {
+      "name": "Pluto",
+      "name_es": "Plutón",
+      "slug": "pluto",
+      "key": "r",
+      "unicode": [
+        "U+2647",
+        "U+2BD3"
+      ],
+      "char": "♇"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+/* Astrodesign Geometrika Free 5.020 / (c) 2019-2026 Adrián Zamora, AstroDeSign
+   Licence: LICENSE.txt. Credit required on websites and apps. Full version: https://astrodesign.es/producto/astrodesign-geometrika/ */
+@font-face{font-family:"Astrodesign Geometrika Free";src:url("../fonts/woff2/AstrodesignGeometrikaFree-Light.woff2") format("woff2"),url("../fonts/ttf/AstrodesignGeometrikaFree-Light.ttf") format("truetype");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"Astrodesign Geometrika Free";src:url("../fonts/woff2/AstrodesignGeometrikaFree-Regular.woff2") format("woff2"),url("../fonts/ttf/AstrodesignGeometrikaFree-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+.agk{font-family:"Astrodesign Geometrika Free";font-weight:400;font-style:normal;text-transform:none;letter-spacing:0;line-height:1;speak:never}
+.agk-light{font-weight:300}
+.agk-aries::before{content:"a"}
+.agk-taurus::before{content:"b"}
+.agk-gemini::before{content:"c"}
+.agk-cancer::before{content:"d"}
+.agk-leo::before{content:"e"}
+.agk-virgo::before{content:"f"}
+.agk-libra::before{content:"g"}
+.agk-scorpio::before{content:"h"}
+.agk-sagittarius::before{content:"i"}
+.agk-capricorn::before{content:"j"}
+.agk-aquarius::before{content:"k"}
+.agk-pisces::before{content:"l"}
+.agk-sun::before{content:"n"}
+.agk-moon::before{content:"m"}
+.agk-mercury::before{content:"q"}
+.agk-venus::before{content:"p"}
+.agk-mars::before{content:"o"}
+.agk-jupiter::before{content:"s"}
+.agk-saturn::before{content:"t"}
+.agk-uranus::before{content:"u"}
+.agk-neptune::before{content:"v"}
+.agk-pluto::before{content:"r"}

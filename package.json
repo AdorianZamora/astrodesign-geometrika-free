@@ -1,0 +1,31 @@
+{
+  "name": "astrodesign-geometrika-free",
+  "version": "5.20.0",
+  "description": "Free astrological glyph font: the 12 zodiac signs, Sun, Moon and the planets up to Pluto in Light and Regular. Font files, SVG, CSS and JSON. Credit required on websites and apps.",
+  "keywords": [
+    "astrology",
+    "zodiac",
+    "font",
+    "icons",
+    "glyphs",
+    "horoscope",
+    "svg",
+    "astrological symbols",
+    "planets",
+    "webfont"
+  ],
+  "homepage": "https://astrodesign.es/producto/astrodesign-geometrika/",
+  "author": "Adrián Zamora (AstroDeSign) <adoriandesign@gmail.com> (https://astrodesign.es)",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "files": [
+    "fonts/",
+    "svg/",
+    "css/",
+    "glyphs.json",
+    "LICENSE.txt",
+    "LICENCIA.md",
+    "README.md"
+  ],
+  "main": "glyphs.json",
+  "style": "css/geometrika-free.css"
+}

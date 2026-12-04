@@ -1,0 +1,61 @@
+ASTRODESIGN GEOMETRIKA FREE LICENSE
+Version 1.0 / December 2026
+
+Copyright (c) 2019-2026 Adrián Zamora (Adorian), AstroDeSign. All rights reserved.
+Contact: adoriandesign@gmail.com / https://astrodesign.es
+
+This licence covers only Astrodesign Geometrika Free (the "Font Software"):
+22 astrological glyphs (the twelve zodiac signs and the ten planets: Sun,
+Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune and Pluto) in two weights, Light and Regular, together with the SVG files, CSS and
+data files distributed with them. The full Astrodesign Geometrika
+family is a different product with its own commercial licence.
+
+1. GRANT
+You may use the Font Software free of charge, for personal and commercial
+projects, under the conditions below. The Font Software is licensed, not sold.
+
+2. YOU MAY
+a) Install and use it on any number of your own devices.
+b) Use it in finished work of any kind: images, print, video, PDF, social
+   media, logos, products and work for clients.
+c) Embed it in websites (as a web font) and in mobile, desktop or web
+   applications, provided you give the credit in section 3.
+d) Share the unmodified files, together with this licence file, free of
+   charge (for example in a code repository or package manager), as long as
+   this licence and the copyright notice travel with them.
+
+3. CREDIT (required for websites and applications)
+Place a visible credit in the credits, "about" screen, footer or
+documentation of the website or application:
+   Astrological glyphs: Astrodesign Geometrika Free by AstroDeSign
+   (https://astrodesign.es)
+
+4. YOU MAY NOT
+a) Sell the Font Software, alone or bundled, or charge for access to it.
+b) Modify the files, convert them into other font formats, or use them to
+   create another typeface, icon set or derivative font.
+c) Remove or replace the AstroDeSign logo glyph assigned to unused keys, or
+   change the font names, copyright or licence information inside the files.
+d) Present the Font Software as your own or as part of another font family.
+e) Use the Font Software, or images of its glyphs, to train or fine-tune
+   artificial intelligence models.
+
+5. FULL VERSION
+More glyphs (71 in total: asteroids, points, angles, aspects and more), weights from 300 to 700, slant, the Outline
+family, variable fonts and broader web and app licences are available only
+with a commercial licence of Astrodesign Geometrika:
+https://astrodesign.es/producto/astrodesign-geometrika/
+
+6. NO WARRANTY
+The Font Software is provided "as is", without warranty of any kind, to the
+extent permitted by law. The author is not liable for any damages arising
+from its use.
+
+7. TERMINATION
+This licence ends automatically if you breach any of its terms. Finished work
+created before the breach may remain in use.
+
+8. LAW
+This licence is governed by Spanish law. Consumers may go to the courts of
+their place of residence; otherwise, the courts of Valencia (Spain) have
+jurisdiction.
