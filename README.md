@@ -37,7 +37,7 @@ Pluto answers to both U+2BD3 (the astrological form) and U+2647.
 
 Use the Unicode characters in native apps (iOS, Android, Flutter, React Native): register the TTF files and set the font family to `Astrodesign Geometrika Free`. Unicode emoji presentation can be avoided by adding the text variation selector `U+FE0E` after the character.
 
-Keys not used by the 22 glyphs show the AstroDeSign logo.
+Uppercase letters show the same glyphs as lowercase. Other keys show the AstroDeSign logo.
 
 ## Glyphs
 
